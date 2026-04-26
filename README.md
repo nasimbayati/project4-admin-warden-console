@@ -56,7 +56,7 @@ This submission is built to match the Project 4 instructions and grading rubric 
 ## Project Structure
 
 ```text
-NeonArk_Project4_Gradle/
+project4-admin-warden-console/
 ├── src/edu/acc/neonark/project4restart/
 │   ├── api/
 │   │   ├── SimulatedRequest.java
