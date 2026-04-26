@@ -1,0 +1,17 @@
+certification_id,warden_id,certification_name,issue_date,expiration_date,certification_status,notes,created_at,updated_at
+5001,1001,Hazard Handling,2024-01-20,2026-01-20,Active,Initial onboarding certification,2024-01-20T10:00:00,2026-01-20T10:00:00
+5002,1001,Command Protocol,2024-02-01,2026-02-01,Active,Required for admin wardens,2024-02-01T09:00:00,2026-02-01T09:00:00
+5003,1002,Field Survival,2024-02-15,2025-02-15,Expired,Needs renewal,2024-02-15T08:30:00,2025-02-15T08:30:00
+5004,1003,Rift Navigation,2023-11-10,2025-11-10,Active,Advanced rift route certification,2023-11-10T12:15:00,2025-11-10T12:15:00
+5005,1004,Training Operations,2024-03-10,2026-03-10,Active,Trainer qualification,2024-03-10T11:45:00,2026-03-10T11:45:00
+5006,1005,Astral Mapping,2024-04-20,2026-04-20,Active,Astral assignment approved,2024-04-20T13:10:00,2026-04-20T13:10:00
+5007,1006,Emergency Response,2023-07-01,2024-07-01,Expired,Expired after termination period,2023-07-01T15:00:00,2024-07-01T15:00:00
+5008,1007,Hazard Handling,2024-05-15,2026-05-15,Active,Trainer field support ready,2024-05-15T08:40:00,2026-05-15T08:40:00
+5009,1008,Command Protocol,2024-02-05,2026-02-05,Revoked,Revoked pending review,2024-02-05T09:10:00,2026-02-05T09:10:00
+5010,1009,Rift Navigation,2024-03-05,2026-03-05,Active,Rift assignment ready,2024-03-05T10:30:00,2026-03-05T10:30:00
+5011,1010,Field Survival,2024-06-10,2026-06-10,Active,New field certification,2024-06-10T14:25:00,2026-06-10T14:25:00
+5012,1011,Breach Response,2024-06-25,2026-06-25,Active,Field escalation approved,2024-06-25T07:55:00,2026-06-25T07:55:00
+5013,1013,Rift Safety Level 1,2024-07-25,2026-07-25,Active,Initial rift safety clearance,2024-07-25T12:05:00,2026-07-25T12:05:00
+5014,1014,Instructional Oversight,2024-08-08,2026-08-08,Active,Trainer leadership track,2024-08-08T10:50:00,2026-08-08T10:50:00
+5015,1017,Command Protocol,2024-10-01,2026-10-01,Active,Admin escalation approved,2024-10-01T09:35:00,2026-10-01T09:35:00
+5016,1020,Field Survival,2024-11-20,2026-11-20,Active,Field deployment ready,2024-11-20T13:15:00,2026-11-20T13:15:00
