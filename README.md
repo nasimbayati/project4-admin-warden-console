@@ -3,8 +3,10 @@
 **Course:** COSC-4301-001 Modern Programming  
 **Project:** Competency 4 - Project 4  
 **Author:** Nasim Bayati  
-**Date:** April 21, 2026  
-**Version:** 1.0.0
+**Date:** April 26, 2026  
+**Version:** 2.0.0
+
+**Acknowledgment:** This README was prepared with editing assistance from OpenAI Codex.
 
 ---
 
